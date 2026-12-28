@@ -142,7 +142,7 @@ For this analysis, I examined skills that appeared more than 10 times among post
 
 **Results:**
 
-| Rank | Skill | Demand count | Average salary (USD) |
+| Rank | Skill | Demand count | Average salary (GBP) |
 |---:|---|---:|---:|
 | 1 | Python | 25 | £74,436 |
 | 2 | SQL | 33 | £68,071 |
