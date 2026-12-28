@@ -58,9 +58,9 @@ LIMIT 10;
 
 **Key findings:**
 
-- Deutsche Bank had the highest reported annual salary in the results, at **$180,000** for a Market Data Lead Analyst position.
-- Shell followed with a reported salary of **$156,500** for a Data Architect – Trading and Supply position.
-- Hasbro offered a reported **$118,140** for a Senior Data Analyst role.
+- Deutsche Bank had the highest reported annual salary in the results, at **£140,000** for a Market Data Lead Analyst position.
+- Shell followed with a reported salary of **£122,231** for a Data Architect – Trading and Supply position.
+- Hasbro offered a reported **£92,271** for a Senior Data Analyst role.
 - The top 10 results included a range of titles, including Data Analyst, Senior Data Analyst, and other data-related specialist positions.
 
 These results show that some data-related roles can offer substantial salaries. However, the results are limited to postings with reported salary information and should not be treated as a complete picture of the UK job market.
@@ -113,18 +113,18 @@ I calculated the average reported annual salary for each skill and ranked the re
 
 **Top 10 skills by average reported salary:**
 
-| Rank | Skill | Average salary (USD) |
+| Rank | Skill | Average salary (GBP) |
 |---:|---|---:|
-| 1 | NumPy | $177,283 |
-| 2 | C++ | $177,283 |
-| 3 | PyTorch | $177,283 |
-| 4 | TensorFlow | $177,283 |
-| 5 | Pandas | $177,283 |
-| 6 | Kafka | $165,000 |
-| 7 | PostgreSQL | $165,000 |
-| 8 | Elasticsearch | $165,000 |
-| 9 | MongoDB | $165,000 |
-| 10 | Aurora | $165,000 |
+| 1 | NumPy | £138,464 |
+| 2 | C++ | £138,464 |
+| 3 | PyTorch | £138,464 |
+| 4 | TensorFlow | £138,464 |
+| 5 | Pandas | £138,464 |
+| 6 | Kafka | £128,870 |
+| 7 | PostgreSQL | £128,870 |
+| 8 | Elasticsearch | £128,870 |
+| 9 | MongoDB | £128,870 |
+| 10 | Aurora | £128,870 |
 
 **Key findings:**
 
@@ -144,10 +144,10 @@ For this analysis, I examined skills that appeared more than 10 times among post
 
 | Rank | Skill | Demand count | Average salary (USD) |
 |---:|---|---:|---:|
-| 1 | Python | 25 | $95,306 |
-| 2 | SQL | 33 | $87,156 |
-| 3 | Excel | 29 | $83,362 |
-| 4 | Tableau | 13 | $82,079 |
+| 1 | Python | 25 | £74,436 |
+| 2 | SQL | 33 | £68,071 |
+| 3 | Excel | 29 | £65,108 |
+| 4 | Tableau | 13 | £64,106 |
 
 **Key findings:**
 
@@ -182,23 +182,11 @@ This project helped me explore the UK Data Analyst job market using SQL and iden
 
 Overall, the analysis supports building a strong foundation in SQL and Excel, then developing skills in Python and business intelligence tools while continuing to explore the requirements of specific Data Analyst roles.
 
-## Project Structure
-
-```text
-SQL_Project_Job_Data_Analysis/
-└── Project_SQL/
-    ├── 1_top_paying_jobs.sql
-    ├── 2_top_paying_job_skills.sql
-    ├── 3_most_in_demand_skills.sql
-    ├── 4_total_paying_skills.sql
-    └── 5_most_optimal_skills.sql
-```
 
 ## Data Source
 
-The project uses the job-posting dataset from Luke Barousse's SQL course project.
+The project uses the job-posting dataset from Luke Barousse.
 
 - [Original dataset and project repository](https://github.com/lukebarousse/SQL_Project_Data_Job_Analysis)
----
-*This project was completed as part of my ongoing development in SQL and data analytics.*
+
 
